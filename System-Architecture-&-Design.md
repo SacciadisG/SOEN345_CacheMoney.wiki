@@ -11,14 +11,14 @@ The Android client is a conventional activity-based Android application. It uses
 
 
 # System Design
-// PLACEHOLDER
+// PLACEHOLDER <br>
 ## Class Diagram
-// PLACEHOLDER
+// PLACEHOLDER <br>
 **UML Class Diagram**
 ![345_Class_Diagram](https://github.com/user-attachments/assets/ba406e62-5df5-4b45-9f07-c01229f569d7)
 
 ## Sequence Diagrams
-// PLACEHOLDER
+// PLACEHOLDER <br>
 **User Login**
 <img alt="SD_UserLogin" src="https://github.com/user-attachments/assets/2e8e8d97-7b0b-43c1-89df-d40e1737abad" />
 
