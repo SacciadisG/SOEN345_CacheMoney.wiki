@@ -20,22 +20,22 @@ The Android client is a conventional activity-based Android application. It uses
 ## Sequence Diagrams
 // PLACEHOLDER
 **User Login**
-<img width="6905" height="4505" alt="SD_UserLogin" src="https://github.com/user-attachments/assets/2e8e8d97-7b0b-43c1-89df-d40e1737abad" />
+<img alt="SD_UserLogin" src="https://github.com/user-attachments/assets/2e8e8d97-7b0b-43c1-89df-d40e1737abad" />
 
 **User Registration**
-<img width="7730" height="5005" alt="SD_UserRegistration" src="https://github.com/user-attachments/assets/258db2bd-9170-4f46-b4c7-d4b2b0309013" />
+<img alt="SD_UserRegistration" src="https://github.com/user-attachments/assets/258db2bd-9170-4f46-b4c7-d4b2b0309013" />
 
 **Browse All Events**
-<img width="5830" height="2755" alt="SD_BrowseEvents" src="https://github.com/user-attachments/assets/139a845f-b507-4eec-8d2a-78dc47efff39" />
+<img alt="SD_BrowseEvents" src="https://github.com/user-attachments/assets/139a845f-b507-4eec-8d2a-78dc47efff39" />
 
 **Host Adds Event**
-<img width="8192" height="4044" alt="SD_AddEvent" src="https://github.com/user-attachments/assets/48e856c7-e9ee-4af3-8919-e24e675db21b" />
+<img alt="SD_AddEvent" src="https://github.com/user-attachments/assets/48e856c7-e9ee-4af3-8919-e24e675db21b" />
 
 **Host Updates Event**
-<img width="6422" height="3755" alt="SD_EditEvent" src="https://github.com/user-attachments/assets/246f2d98-fb03-4b62-ae8f-1402f8cf8fc4" />
+<img alt="SD_EditEvent" src="https://github.com/user-attachments/assets/246f2d98-fb03-4b62-ae8f-1402f8cf8fc4" />
 
 **Host Deletes Event**
-<img width="5192" height="3005" alt="SD_DeleteEvent" src="https://github.com/user-attachments/assets/cf2fe195-49e5-4342-a5d4-89ecddf85adb" />
+<img alt="SD_DeleteEvent" src="https://github.com/user-attachments/assets/cf2fe195-49e5-4342-a5d4-89ecddf85adb" />
 
 **User Creates Reservation to an Event**
-<img width="8192" height="3157" alt="SD_CreateRes" src="https://github.com/user-attachments/assets/9a074b56-3ce1-418b-8f50-cc0570fbbb17" />
+<img alt="SD_CreateRes" src="https://github.com/user-attachments/assets/9a074b56-3ce1-418b-8f50-cc0570fbbb17" />
