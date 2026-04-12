@@ -18,7 +18,6 @@ The Android client is a conventional activity-based Android application. It uses
 ![345_Class_Diagram](https://github.com/user-attachments/assets/ba406e62-5df5-4b45-9f07-c01229f569d7)
 
 ## Sequence Diagrams
-// PLACEHOLDER <br>
 **User Login** <br>
 A client submits an email or phone number along with a password. The system looks up the matching user, verifies the password hash, and returns the authenticated user profile.
 <img alt="SD_UserLogin" src="https://github.com/user-attachments/assets/2e8e8d97-7b0b-43c1-89df-d40e1737abad" />
