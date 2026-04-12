@@ -19,23 +19,30 @@ The Android client is a conventional activity-based Android application. It uses
 
 ## Sequence Diagrams
 // PLACEHOLDER <br>
-**User Login**
+**User Login** <br>
+A client submits an email or phone number along with a password. The system looks up the matching user, verifies the password hash, and returns the authenticated user profile.
 <img alt="SD_UserLogin" src="https://github.com/user-attachments/assets/2e8e8d97-7b0b-43c1-89df-d40e1737abad" />
 
-**User Registration**
+**User Registration** <br>
+A client submits a registration request with name, credentials (email or phone), password, and role. The system checks for duplicate accounts, hashes the password via BCrypt, persists the new user, and returns the user profile.
 <img alt="SD_UserRegistration" src="https://github.com/user-attachments/assets/258db2bd-9170-4f46-b4c7-d4b2b0309013" />
 
-**Browse All Events**
+**Browse All Events** <br>
+A client requests the full list of available events. The system retrieves all events from the database and returns them as a list of event response DTOs.
 <img alt="SD_BrowseEvents" src="https://github.com/user-attachments/assets/139a845f-b507-4eec-8d2a-78dc47efff39" />
 
-**Host Adds Event**
+**Host Adds Event** <br>
+A host submits a new event with title, date, location, category, and capacity. The system verifies the organizer exists, validates the event fields, saves the event, and returns the created event.
 <img alt="SD_AddEvent" src="https://github.com/user-attachments/assets/48e856c7-e9ee-4af3-8919-e24e675db21b" />
 
-**Host Updates Event**
+**Host Updates Event** <br>
+A host submits updated details for an existing event. The system fetches the original event by ID, validates and merges the changes, saves the updated entity, and returns it.
 <img alt="SD_EditEvent" src="https://github.com/user-attachments/assets/246f2d98-fb03-4b62-ae8f-1402f8cf8fc4" />
 
-**Host Deletes Event**
+**Host Deletes Event** <br>
+A host requests deletion of an event by ID. The system confirms the event exists, removes it from the database, and returns a 204 No Content response.
 <img alt="SD_DeleteEvent" src="https://github.com/user-attachments/assets/cf2fe195-49e5-4342-a5d4-89ecddf85adb" />
 
-**User Creates Reservation to an Event**
+**User Creates Reservation to an Event** <br>
+A customer submits a reservation request specifying a user, event, and ticket quantity. The system fetches both entities, persists the reservation, sends an email confirmation via SMTP, and returns a reservation summary.
 <img alt="SD_CreateRes" src="https://github.com/user-attachments/assets/9a074b56-3ce1-418b-8f50-cc0570fbbb17" />
