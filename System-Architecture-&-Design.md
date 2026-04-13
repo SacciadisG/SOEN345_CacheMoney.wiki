@@ -12,6 +12,19 @@ The Android client is a conventional activity-based Android application. It uses
 
 # System Design
 // PLACEHOLDER <br>
+## Database Design <br>
+The SpareSeat relational schema maps each core domain concept ****(Users, Events, and Reservations)**** to its own table, directly reflecting the entities identified during requirements analysis. 
+<br>
+The ****Users**** table is the central identity store. It holds a BCrypt-hashed password, contact fields (email and phone_number, both unique-constrained to enforce one account per credential), and a role column that lets the service layer distinguish customers from hosts without a separate table or join. 
+
+The ****Events**** table captures all bookable-event metadata (i.e. title, date, location, category, capacity, description, and status). Rather than embedding organizer information, it references users through a many-to-one foreign key (organizer_id), so a single host can manage many events without data duplication and profile changes propagate automatically. 
+
+The ****Reservations**** table is an associative entity linking customers to events via foreign keys to both users.id and events.event_id, modelling the many-to-many booking relationship. It carries a quantity attribute to record tickets per reservation. Isolating bookings in their own table keeps capacity accounting to a simple aggregation query and provides a stable primary key for confirmation emails and cancellation flows. 
+
+All primary keys use auto-incrementing identity generation. Not-null constraints on critical columns (password hash, event title/date/location, and both reservation foreign keys) enforce data integrity at the persistence layer, serving as a defence-in-depth complement to the service-layer validation described in the non-functional requirements. The accompanying database design schema & related class diagram can be found below. 
+**Database Design Schema**
+<img alt="345_Database_Design" src="https://github.com/user-attachments/assets/993da5d9-7205-44cf-930f-1cb923f8fceb" />
+
 ## Class Diagram
 // PLACEHOLDER <br>
 **UML Class Diagram**
