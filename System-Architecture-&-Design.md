@@ -11,7 +11,6 @@ The Android client is a conventional activity-based Android application. It uses
 
 
 # System Design
-// PLACEHOLDER <br>
 ## Database Design <br>
 The SpareSeat relational schema maps each core domain concept ****(Users, Events, and Reservations)**** to its own table, directly reflecting the entities identified during requirements analysis. 
 
