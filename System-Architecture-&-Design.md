@@ -14,7 +14,7 @@ The Android client is a conventional activity-based Android application. It uses
 // PLACEHOLDER <br>
 ## Database Design <br>
 The SpareSeat relational schema maps each core domain concept ****(Users, Events, and Reservations)**** to its own table, directly reflecting the entities identified during requirements analysis. 
-<br>
+
 The ****Users**** table is the central identity store. It holds a BCrypt-hashed password, contact fields (email and phone_number, both unique-constrained to enforce one account per credential), and a role column that lets the service layer distinguish customers from hosts without a separate table or join. 
 
 The ****Events**** table captures all bookable-event metadata (i.e. title, date, location, category, capacity, description, and status). Rather than embedding organizer information, it references users through a many-to-one foreign key (organizer_id), so a single host can manage many events without data duplication and profile changes propagate automatically. 
