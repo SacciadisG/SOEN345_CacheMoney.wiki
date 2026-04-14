@@ -29,8 +29,8 @@ The application follows a two-tier client-server architecture. The backend is a 
 
 | Name | GitHub Username | Student ID |
 |------|----------------|------------|
-|Gregory Sacciadis|SacciadisG|40207512|
-|      |                |            |
-|      |                |            |
-|      |                |            |
-|      |                |            |
+|Gregory Sacciadis| SacciadisG |40207512|
+|Benjamin Liu| benjaminsunliu |40280899|
+|Jordan Yeh| YehJordan |40283075|
+|Hendrik Tebeng| hendriktebeng |40282196|
+|Akshey Visuvalingam| Akshey-Visu |40270505|
