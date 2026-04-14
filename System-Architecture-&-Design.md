@@ -22,7 +22,8 @@ The ****Reservations**** table is an associative entity linking customers to eve
 
 All primary keys use auto-incrementing identity generation. Not-null constraints on critical columns (password hash, event title/date/location, and both reservation foreign keys) enforce data integrity at the persistence layer, serving as a defence-in-depth complement to the service-layer validation described in the non-functional requirements. The accompanying database design schema & related class diagram can be found below. 
 **Database Design Schema**
-<img alt="345_Database_Design" src="https://github.com/user-attachments/assets/993da5d9-7205-44cf-930f-1cb923f8fceb" />
+<img alt="345_Database_Design" src="https://github.com/user-attachments/assets/46813d60-80d7-4b6e-bc4e-308da46d0073" />
+
 
 ## Class Diagram
 // PLACEHOLDER <br>
