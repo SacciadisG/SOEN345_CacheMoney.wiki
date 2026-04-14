@@ -38,3 +38,5 @@ The application follows a two-tier client-server architecture. The backend is a 
 ## Project Demo
 
 https://github.com/user-attachments/assets/e806300c-ffc0-42fb-ab38-447cb90bf6a9
+
+[YouTube Link to Demo](https://www.youtube.com/watch?v=jjJl4lh1TS4)
