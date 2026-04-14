@@ -17,8 +17,6 @@
 * Users can cancel reservations.
 
 
-https://youtu.be/jjJl4lh1TS4
-
 ## Admin Features
 
 * Admins can create new events.
@@ -30,3 +28,5 @@ https://youtu.be/jjJl4lh1TS4
 * Admins can view all reservations.
 
 * Admins can manage users.
+
+Demo of our App: https://youtu.be/jjJl4lh1TS4
